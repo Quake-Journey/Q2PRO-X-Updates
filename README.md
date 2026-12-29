@@ -13,3 +13,15 @@ Stable Windows client updates for Q2PRO-X. Open the latest release for the manua
 When a player respawned, the body left behind could suddenly change color. This was especially noticeable on female and cyborg models. Highlighting now keeps the colors of the displayed model, including custom colors for the head, torso and limbs.
 
 [Windows x64 · 1.6.2 HF1](https://github.com/Quake-Journey/Q2PRO-X-Updates/releases/download/v1.6.2-hf1/q2pro-x-1.6.2-hf1.zip) · [Source / Исходники](https://github.com/Quake-Journey/Q2PRO-X-Source)
+
+## Q2PRO-X 1.6.2 HF2
+
+- В режиме «Модель+части» настройка «Чистые цвета» теперь действует и на оружие в руках других игроков. Если выбрать белый цвет для рейлгана, он станет белым. При выключенной настройке сохранится рисунок текстуры.
+- В меню OpenTDM-X списки «Ротация карт» и «Стиль по картам» открываются первым щелчком мыши. Кнопка «Назад» возвращает на предыдущий экран и больше не открывает список повторно.
+- Клиент заранее готовит шейдеры подсветки оружия, чтобы избежать рывка при первом появлении соперника в кадре.
+
+- In Model parts mode, Fullbright colors now applies to weapons held by other players. Choose white for the railgun and it will appear white. Turn the option off to keep the weapon texture visible.
+- In the OpenTDM-X menu, Map rotation and Style per map now open with a single click. Back returns to the previous screen without reopening the list.
+- The client now prepares weapon highlight shaders in advance to prevent a hitch when an opponent first comes into view.
+
+[Windows x64 · 1.6.2 HF2](https://github.com/Quake-Journey/Q2PRO-X-Updates/releases/download/v1.6.2-hf2/q2pro-x-1.6.2-hf2.zip) · [Source / Исходники](https://github.com/Quake-Journey/Q2PRO-X-Source)
