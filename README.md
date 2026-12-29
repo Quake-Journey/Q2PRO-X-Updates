@@ -25,3 +25,15 @@ When a player respawned, the body left behind could suddenly change color. This 
 - The client now prepares weapon highlight shaders in advance to prevent a hitch when an opponent first comes into view.
 
 [Windows x64 · 1.6.2 HF2](https://github.com/Quake-Journey/Q2PRO-X-Updates/releases/download/v1.6.2-hf2/q2pro-x-1.6.2-hf2.zip) · [Source / Исходники](https://github.com/Quake-Journey/Q2PRO-X-Source)
+
+## Q2PRO-X 1.6.2 HF3
+
+- Теперь при проверке обновлений из меню видно, какую версию клиент уже скачивает в фоне и сколько процентов загружено. Когда файлы готовы, окно подскажет, что для установки пора закрыть игру.
+- Повторное нажатие возвращает открытое окно обновления. Если на GitHub за время загрузки вышла новая версия, в окне остаются номер и список изменений той версии, которая скачивается.
+- Исправлена ошибка доступа к writer.lock при одновременном ручном и автоматическом обновлении. Улучшена проверка выхода из игры, когда клиент и обновлятор работают с разными правами.
+
+- Open the update window during a background download to see the version and percentage complete. When the files are ready, the window asks you to close Q2PRO-X to finish installing.
+- Opening the updater again brings the existing window to the front. If a newer release appears on GitHub mid-download, the window keeps showing the version and release notes for the download in progress.
+- Fixed the writer.lock error when manual and automatic updates overlap. The updater now checks for running clients more reliably when Windows permissions differ.
+
+[Windows x64 · 1.6.2 HF3](https://github.com/Quake-Journey/Q2PRO-X-Updates/releases/download/v1.6.2-hf3/q2pro-x-1.6.2-hf3.zip) · [Source / Исходники](https://github.com/Quake-Journey/Q2PRO-X-Source)
